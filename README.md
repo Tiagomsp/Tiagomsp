@@ -1,16 +1,45 @@
-## Hi there 👋
+# Olá! 👋 Sou o Tiago Pinto
 
-<!--
-**Tiagomsp/Tiagomsp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Futuro Programador Web | Em aprendizagem
 
-Here are some ideas to get you started:
+Bem-vindo ao meu perfil GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aos 30 anos decidi abraçar um novo desafio profissional e iniciar um percurso na área das Tecnologias de Informação.
+
+Atualmente encontro-me a frequentar uma formação de **Programação Web**, onde estou a desenvolver conhecimentos e competências na criação de páginas e aplicações Web.
+
+### 🚀 Tecnologias e ferramentas
+
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+- SQL
+- Git e GitHub
+
+### 📚 Atualmente a aprender
+
+- Desenvolvimento Web
+- Programação e lógica
+- Bases de dados
+- Controlo de versões com Git e GitHub
+
+### 🛠️ Projetos
+
+Alguns dos projetos desenvolvidos durante a minha formação:
+
+- **Portefólio Pessoal** – apresentação do meu percurso, formação e projetos.
+- **Gamer Headsets** – desenvolvimento de uma loja online fictícia de headsets gaming.
+- **Base de Dados SQL** – projeto de criação e organização de uma base de dados para uma loja online.
+
+### 🎯 Objetivo
+
+Continuar a aprender, desenvolver projetos práticos e adquirir experiência para iniciar uma carreira profissional na área da programação.
+
+### 📫 Contacto
+
+Podes acompanhar a minha evolução e os meus projetos aqui no GitHub.
+
+---
+
+⭐ Obrigado pela visita ao meu perfil!
